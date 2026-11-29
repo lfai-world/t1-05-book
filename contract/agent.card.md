@@ -11,7 +11,7 @@
 | Data access | 서랍 12개 + 본사(비공개) · 공개는 05 웹 책 · 프로필 |
 | Known failure modes | 불량 상위: 없음 |
 | Eval summary | 자동 합격 5/5 · 사람 OK 0/0 판정 |
-| Last evaluated | 2026-11-28 12:13 KST (run 46101647352) |
-| Budget | 이번 달 207/2000분 (10.3%) · 월말 예상 11.1% · 기기 5.5분(0원) |
-| Rollback | t1-12-mirror 릴리스 mirror-20261128-121300 (최근 5개 보관) |
+| Last evaluated | 2026-11-29 10:58 KST (run 46213415281) |
+| Budget | 이번 달 215/2000분 (10.8%) · 월말 예상 11.1% · 기기 5.5분(0원) |
+| Rollback | t1-12-mirror 릴리스 mirror-20261129-105735 (최근 5개 보관) |
 | Incident contact | 계정 주인 · 텔레그램 보고 |
