@@ -1,4 +1,4 @@
-# QA — 2026-12-07 11:25 KST
+# QA — 2026-12-08 16:04 KST
 
 **96 / 100** — measured by the runner itself; anything it cannot measure scores 0.
 
@@ -22,4 +22,4 @@
 | Profile | Playbook linked from the profile | 5 | 5 | link |
 | Fab | Every chapter meets the output spec (contract/output.schema.json) — auto inspection | 12 | 12 | 5/5 · defects {} |
 | Fab | Contract pack installed (charter · FMEA · spec · defect codes · guardrails · permissions · agent card) | 6 | 6 | contract/ |
-| Fab | Cost ledger written and month projection under 70 % of the free minutes | 6 | 6 | 45 min · projected 10.0% |
+| Fab | Cost ledger written and month projection under 70 % of the free minutes | 6 | 6 | 54 min · projected 10.5% |
