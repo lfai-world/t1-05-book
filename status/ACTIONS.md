@@ -2,8 +2,8 @@
 
 | Item | Value |
 |---|---|
-| Last run | 2026-12-11T10:52Z |
+| Last run | 2026-12-12T10:57Z |
 | Trigger | schedule → daily-check |
-| Jobs | line (cloud) → post (cloud) · run 48767455554 · **media = 기기 데몬**(hosted 0분) |
+| Jobs | line (cloud) → post (cloud) · run 48965767521 · **media = 기기 데몬**(hosted 0분) |
 | Signals | inbox push · gate approval · daily 06:00 KST check → private runner directly (public repos hold no keys) |
 | Mirror | git bundles of 12 stations — releases in t1-12-mirror (latest 5) |
